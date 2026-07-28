@@ -52,12 +52,6 @@ Tecnologias:
 
 ---
 
-## 📊 Estatísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=victor-macalin\&show_icons=true\&theme=tokyonight)
-
----
-
 ## 📫 Contato
 
 💼 LinkedIn: ([adicione aqui](https://www.linkedin.com/in/victor-macalin/))
