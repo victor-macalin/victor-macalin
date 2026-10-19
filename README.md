@@ -54,7 +54,7 @@ Tecnologias:
 
 ## 📫 Contato
 
-💼 LinkedIn: ([adicione aqui](https://www.linkedin.com/in/victor-macalin/))
+💼 LinkedIn: ((https://www.linkedin.com/in/victor-macalin/))
 
 ---
 
